@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetConnect — Accueil</title>
+  <link rel="stylesheet" href="../css/style-accueil.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE / NAVIGATION ===== -->
+  <header>
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo PetConnect" width="40">
+      <span>PetConnect</span>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Accueil</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="adoption.html">Adoption</a>
+      <a href="favoris_contact.html">Favoris</a>
+      <a href="favoris_contact.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== BANNIÈRE ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Adoptez, aimez, protégez.</h1>
+      <p>Chaque animal mérite une famille. Découvrez nos pensionnaires.</p>
+      <a href="animaux.html" class="btn">Rencontrer les animaux</a>
+    </div>
+  </section>
+
+  <!-- ===== ANIMAUX À LA UNE (rempli par JS) ===== -->
+  <section class="vedettes">
+    <h2>Nos pensionnaires à la une</h2>
+    <div id="listeVedettes" class="cartes"></div>
+  </section>
+
+  <!-- ===== ÉTAPES ADOPTION ===== -->
+  <section class="etapes">
+    <h2>Comment adopter ?</h2>
+    <div class="etapes-grid">
+      <div class="etape"><span>1</span><h3>Découvrir</h3><p>Parcourez le catalogue.</p></div>
+      <div class="etape"><span>2</span><h3>Rencontrer</h3><p>Prenez contact avec nous.</p></div>
+      <div class="etape"><span>3</span><h3>Demander</h3><p>Remplissez le formulaire.</p></div>
+      <div class="etape"><span>4</span><h3>Accueillir</h3><p>Bienvenue à la maison !</p></div>
+    </div>
+  </section>
+
+  <!-- ===== CHIFFRES ===== -->
+  <section class="chiffres">
+    <div><strong>12</strong><p>animaux recueillis</p></div>
+    <div><strong>8</strong><p>adoptions réussies</p></div>
+    <div><strong>5</strong><p>bénévoles</p></div>
+  </section>
+
+  <!-- ===== TÉMOIGNAGES ===== -->
+  <section class="temoignages">
+    <h2>Témoignages (fictifs)</h2>
+    <div class="temoignages-grid">
+      <blockquote>« Une expérience merveilleuse ! » — <em>Sami</em></blockquote>
+      <blockquote>« Mon chat est devenu ma famille. » — <em>Leila</em></blockquote>
+      <blockquote>« Accueil chaleureux et sérieux. » — <em>Karim</em></blockquote>
+    </div>
+  </section>
+
+  <!-- ===== DIAPORAMA PHOTOS (JS) ===== -->
+  <section class="diaporama">
+    <h2>En images</h2>
+    <img id="slide" src="../images/hero.jpg" alt="Diaporama">
+  </section>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer>
+    <p>© 2026 PetConnect — Projet pédagogique. Témoignages fictifs.</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/accueil.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetConnect — Favoris & Contact</title>
+  <link rel="stylesheet" href="../css/style-favoris_contact.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo" width="40"><span>PetConnect</span>
+    </div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="adoption.html">Adoption</a>
+      <a href="favoris_contact.html" class="active">Favoris</a>
+      <a href="favoris_contact.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== SECTION FAVORIS ===== -->
+    <section id="favoris">
+      <h1>Mes favoris ❤️</h1>
+      <div id="listeFavoris" class="grille"></div>
+    </section>
+
+    <!-- ===== SECTION CONTACT ===== -->
+    <section id="contact">
+      <h1>Contactez-nous</h1>
+
+      <div class="contact-layout">
+        <div class="infos-pratiques">
+          <h3>Informations pratiques</h3>
+          <p>📍 Adresse : 12 rue des Animaux, Sousse (fictive)</p>
+          <p>📞 Téléphone : +216 70 000 000 (fictif)</p>
+          <p>✉️ Email : contact@petconnect.tn (fictif)</p>
+          <p>🕐 Horaires : Lun–Sam, 9h–17h</p>
+
+          <h3 style="margin-top:20px">FAQ</h3>
+          <div class="faq">
+            <button class="faq-question">Quels sont les critères d'adoption ? <span>+</span></button>
+            <div class="faq-reponse"><p>Être majeur, avoir un logement adapté et accepter les engagements de soins.</p></div>
+
+            <button class="faq-question">L'adoption est-elle payante ? <span>+</span></button>
+            <div class="faq-reponse"><p>Une participation fictive aux frais de vaccination peut être demandée.</p></div>
+
+            <button class="faq-question">Combien de temps prend la procédure ? <span>+</span></button>
+            <div class="faq-reponse"><p>Environ 1 à 2 semaines (simulation).</p></div>
+
+            <button class="faq-question">Puis-je adopter si j'ai un autre animal ? <span>+</span></button>
+            <div class="faq-reponse"><p>Oui, après une rencontre pour vérifier la compatibilité.</p></div>
+          </div>
+        </div>
+
+        <div class="formulaire-contact">
+          <h3>Formulaire de contact</h3>
+          <form id="formContact" novalidate>
+            <label>Nom *</label>
+            <input type="text" id="cNom" required>
+            <span class="erreur" id="errCNom"></span>
+
+            <label>Email *</label>
+            <input type="email" id="cEmail" required>
+            <span class="erreur" id="errCEmail"></span>
+
+            <label>Message *</label>
+            <textarea id="cMessage" rows="5" required></textarea>
+            <span class="erreur" id="errCMessage"></span>
+
+            <button type="submit" class="btn-primaire">Envoyer</button>
+            <div id="confirmationContact"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer><p>© 2026 PetConnect — Projet pédagogique. Coordonnées fictives.</p></footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/favoris_contact.js"></script>
+</body>
+</html>
